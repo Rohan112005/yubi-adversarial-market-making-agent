@@ -1,9 +1,9 @@
 # Problem 3 — Adversarial Market-Making Agent
 
-Candidate Name: ROHAN
-Institution & Roll Identifier:VIT-AP| 23BCE8401
-GitHub Repository Link: https://github.com/Rohan112005/yubi-adversarial-market-making-agent
-Target Commit Hash: To be provided separately after pushing.
+Candidate Name: ROHAN  
+Institution & Roll Identifier: VIT-AP | 23BCE8401  
+GitHub Repository Link: https://github.com/Rohan112005/yubi-adversarial-market-making-agent  
+Target Commit Hash:e6582ba0bfc5397b8406c0a9843230aa601cd106
 
 ## 1. Problem Definition
 
@@ -27,7 +27,7 @@ The event loop is sequential per agent instance. The 68-test suite covers invali
 
 ## 6. Empirical Benchmarks & Performance Metrics
 
-**Owner-verified environment:** Windows, Python 3.11.9 virtual environment; `python -m pytest tests/ -v` reported **68 passed in 4.43 seconds**. Docker 29.6.2 successfully built the image and `run.ps1` processed three sample JSONL market events, returning three quote responses without a malformed-line warning. A cold Docker build was observed to complete in about 20 seconds on the owner's machine.
+**Owner-verified environment:** Windows, Python 3.11.9 virtual environment; `python -m pytest tests/ -v` reported **68 passed in 4.43 seconds**. Docker 29.6.2 successfully built the image and `run.ps1` processed three sample JSONL market events, returning three quote responses without a malformed-line warning. A Docker image build completed in about 20 seconds on the owner's machine.
 
 **Synthetic performance assumptions:** four scenarios (normal, buy pressure, sell pressure, high volatility), 5,000 events/run, initial cash 10,000, assumed 1 bp fee and 25% queue-participation fill approximation. Across 60 runs/15 seeds, mean net P&L was +77.95, median +58.40 and 34/60 runs were positive. Scenario means: normal -43.01 (0/15 positive); buy pressure +171.68 (15/15); sell pressure +183.56 (15/15); high volatility -0.44 (4/15). An additional five-seed holdout averaged +79.07 over 20 runs, with 12/20 positive. High-volatility quoting was almost entirely suppressed (about 1.53 fills per 5,000-event run). These are synthetic diagnostics, not evidence of live profitability or an official leaderboard score. No official latency percentile or throughput benchmark is claimed.
 
@@ -41,4 +41,4 @@ OpenAI ChatGPT (GPT-6) was used for code drafting, test ideas, benchmark interpr
 
 ---
 
-**Submission checks still required:** Replace all metadata placeholders; verify the official input/output, matching, cancellation, fee and scoring contract; run the official evaluator; publish the repository; create the final commit before the cutoff; record its exact SHA; and freeze the submitted branch. Local tests and Docker execution passed, but official evaluator compatibility and profitable live performance remain unverified.
+**Submission checks still required:** Verify the official input/output, matching, cancellation, fee and scoring contract; run the official evaluator; record the exact commit SHA in the challenge submission form; and freeze the submitted branch. Local tests and Docker execution passed, but official evaluator compatibility and profitable live performance remain unverified.
