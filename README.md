@@ -175,4 +175,3 @@ These are **synthetic development results, not official profitability evidence**
 
 At 10× event throughput, the likely bottlenecks are Python JSON/Pydantic parsing, per-event feature updates and serialized state transitions. A next-scale design would profile first, then partition independent symbols into single-writer workers and optimize parsing/hot calculations only where measurements justify it. The current agent intentionally serializes state per process to protect order and position invariants.
 
-**Do not submit this as officially validated or profitable until the official evaluator has been run and its unmodified results archived.** See `SUBMISSION.md`, `docs/EXECUTION_LIFECYCLE.md`, `docs/TOXICITY_CONTROLLER.md` and `docs/MARKOUT_AND_ROBUSTNESS.md` for the detailed defense material.
